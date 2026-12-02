@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+p.clase1{
+
+    color:green;
+    text-shadow: 3px 2px grey;
+}
+
+p.clase2{
+
+    color:black;
+    text-shadow: 3px -3px 10px red, 3px 3px 3px black;
+}
+
+p.clase3{
+
+    color:black;
+    text-shadow: 3px -3px 5px red, 3px 8px 5px blue,3px 3px 3px black;
+}
+
+p.clase4{
+
+    color:rgb(192, 188, 188);
+    text-shadow: 0px 2px 2px black
+}
+
+p.clase5{
+
+    color:grey;
+    text-shadow: -3px -2px 2px black
+}
+
+p.clase6{
+
+    color:rgb(192, 188, 188);
+    text-shadow: 2px 2px 2px black
+}
